@@ -23,7 +23,7 @@ I’m a B.Tech Computer Science student interested in practical AI systems and f
 ### [VidhanAi](https://github.com/DEATHGATE01/VidhanAi)
 Parliamentary research platform for exploring and simplifying Indian bills. The project README reports a corpus of 938+ bills and a retrieval pipeline with citation-backed responses.
 
-### [Krikbuzz](https://github.com/DEATHGATE01/Krikbuzz)
+### [Krikbuzz](https://github.com/DEATHGATE01/Krikbuzz-Live)
 Live cricket match center built with React, TypeScript, Node.js, and PostgreSQL. Stores ball-by-ball events and replays missed deliveries when clients reconnect; includes an optional LLM commentary worker.
 
 ### [Aura Search](https://github.com/DEATHGATE01/Aura-Search)
